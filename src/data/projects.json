@@ -332,7 +332,7 @@
   {
     "type": "vr",
     "category": "hobby",
-    "url": "https://holo-booth.herokuapp.com/",
+    "url": "https://holobooth.yannklein.dev/",
     "img": "w_640,h_640,c_fill,so_0/wqz0lgbspas5no6eiwtq",
     "title": "Holobooth 👓",
     "description": "Create your own AR hologram from any video with ThreeJS and shaders.",
